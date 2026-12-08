@@ -1,48 +1,23 @@
-# Hello, I'm rintarop!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="rintarop studio — つくって、ためして、書きのこす。" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-I'm a web engineer based in Japan, working as a backend engineer building applications for the advertising industry.
+Software engineer in Tokyo. I run **rintarop studio**, a one-person label for games and small tools.
 
-Outside of work, I enjoy developing personal projects and exploring new technologies.
+### Works
 
-- 🔭 Currently working on **ad-tech backend systems**
-- 🌱 Interested in **Rust**, **TypeScript**, and **Supabase**
-- 🚀 Building [MeeToo](https://mee2.net) — a scheduling app
+| | | |
+|---|---|---|
+| **Rogue Fantasy** | Roguelike card battler | Released · [roguefantasy.app](https://roguefantasy.app) |
+| **Tokyo Runner** | Runner game set in Tokyo | In development · [tokyorunner.rintarop.com](https://tokyorunner.rintarop.com) |
+| **Castle Breakers** | — | In development |
+| **MeeToo** | Group scheduling app | [mee2.net](https://mee2.net) |
 
-## My GitHub Stats
+### Stack
 
+`TypeScript` `Go` `Rust` `React` `Godot` `Cloudflare`
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="output/metrics.svg" width="400" />
-    <source media="(prefers-color-scheme: light)" srcset="output/metrics.svg" width="400" />
-    <img alt="github profile contributions chart"    src="https://raw.githubusercontent.com/username/username/output-3d-contrib/day.svg" />
-  </picture>
-</p>
+### Elsewhere
 
-<p align="left" >
-	<picture>
-	  <source media="(prefers-color-scheme: dark)"  srcset="profile-3d-contrib/profile-night-rainbow.svg" width="700" />
-	  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg" width="700" />
-	  <img alt="github profile contributions chart"    src="https://raw.githubusercontent.com/username/username/output-3d-contrib/day.svg" />
-	</picture>
-</p>
-
-
-## Skills
-
-- **Languages**: Go, TypeScript, Python, Rust
-- **Frameworks**: Fiber, Next.js, FastAPI
-- **Tools**: Git, Docker, Kubernetes, Terraform, Bun
-
-## Projects
-
-### [MeeToo](https://mee2.net)
-
-A scheduling app that lets you create and share events so participants can submit their availability and coordinate plans easily.
-
-**Tech Stack**: Next.js, Supabase
-
-## Connect with me
-
-- [LinkedIn](https://www.linkedin.com/in/rintaro-takata-808b8925a/)
-- [Twitter](https://twitter.com/rintarop_)
+[rintarop.com](https://rintarop.com) · [X](https://x.com/rintarop_) · [support@rintarop.com](mailto:support@rintarop.com)
