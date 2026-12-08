@@ -7,12 +7,7 @@ Software engineer in Tokyo. I run **rintarop studio**, a one-person label for ga
 
 ### Works
 
-| | | |
-|---|---|---|
-| **Rogue Fantasy** | Roguelike card battler | Released · [roguefantasy.app](https://roguefantasy.app) |
-| **Tokyo Runner** | Runner game set in Tokyo | In development · [tokyorunner.rintarop.com](https://tokyorunner.rintarop.com) |
-| **Castle Breakers** | — | In development |
-| **MeeToo** | Group scheduling app | [mee2.net](https://mee2.net) |
+Games and tools from rintarop studio → **[rintarop.com/works](https://rintarop.com/works)**
 
 ### Stack
 
